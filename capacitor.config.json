@@ -1,0 +1,11 @@
+{
+  "appId": "com.classattendance.app",
+  "appName": "Class Attendance",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "path": "android"
+  }
+}
